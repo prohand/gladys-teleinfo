@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.3.4] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.3.3] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -97,7 +101,8 @@ All notable changes to this integration are documented here. The format follows
   store admission checks; Dependabot keeps the npm dependencies, the GitHub Actions and the
   Docker base image up to date.
 
-[Unreleased]: https://github.com/prohand/gladys-teleinfo/compare/v1.3.3...HEAD
+[Unreleased]: https://github.com/prohand/gladys-teleinfo/compare/v1.3.4...HEAD
+[1.3.4]: https://github.com/prohand/gladys-teleinfo/compare/v1.3.3...v1.3.4
 [1.3.3]: https://github.com/prohand/gladys-teleinfo/compare/v1.3.2...v1.3.3
 [1.3.2]: https://github.com/prohand/gladys-teleinfo/compare/v1.3.1...v1.3.2
 [1.3.1]: https://github.com/prohand/gladys-teleinfo/compare/v1.3.0...v1.3.1
